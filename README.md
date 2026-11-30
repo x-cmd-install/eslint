@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v10.16.0` (2026-11-27)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-30
 
 ## Popularity
 
-- **Stars**: 27,661 · **Forks**: 5,219 · **Open issues**: 11,111 · **Contributors**: 1,128
+- **Stars**: 27,664 · **Forks**: 5,219 · **Open issues**: 11,113 · **Contributors**: 1,128
 
 ## Totals (cumulative)
 
-- **Releases**: 398 · **Merged PRs**: 7337 · **Open PRs**: 48 · **Closed issues**: 10997 · **Open issues**: 114 · **Commits**: 11148
+- **Releases**: 398 · **Merged PRs**: 7339 · **Open PRs**: 50 · **Closed issues**: 10997 · **Open issues**: 116 · **Commits**: 11150
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 3 | 46 | 23 | 18 | 25 | 52 |
-| last60d | 2026-09-30 | 5 | 78 | 28 | 39 | 35 | 90 |
-| 90d | 2026-08-31 | 7 | 120 | 31 | 58 | 38 | 139 |
-| last180d | 2026-06-02 | 15 | 287 | 33 | 136 | 48 | 329 |
-| 360d | 2025-12-04 | 32 | 523 | 39 | 240 | 71 | 592 |
-| last720d | 2024-12-09 | 61 | 1034 | 48 | 634 | 90 | 1278 |
+| 30d | 2026-10-31 | 2 | 46 | 25 | 18 | 25 | 55 |
+| last60d | 2026-10-01 | 5 | 78 | 30 | 37 | 37 | 93 |
+| 90d | 2026-09-01 | 7 | 118 | 33 | 58 | 40 | 142 |
+| last180d | 2026-06-03 | 15 | 289 | 35 | 134 | 50 | 332 |
+| 360d | 2025-12-05 | 32 | 524 | 41 | 237 | 73 | 595 |
+| last720d | 2024-12-10 | 61 | 1036 | 50 | 633 | 92 | 1273 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for eslint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:08:15Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:05:06Z._
