@@ -2,97 +2,97 @@ about:
   description: "Find and fix problems in your JavaScript code."
   license: MIT
   homepage: https://eslint.org
-  head: 5e60b70
+  head: ad67ce7
   archived: false
   latestVersion: "v10.16.0"
   latestRelease: "v10.16.0"
   latestPrerelease: "v10.0.0-rc.2"
-  collectedAt: 2026-12-02T23:25:14Z
+  collectedAt: 2026-12-04T03:18:30Z
 timeline:
   created: 2013-06-29
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 2026-11-27
   lastRelease: 2026-11-27
   lastPrerelease: 2026-01-27
 popularity:
-  star: 27668
-  watcher: 335
-  fork: 5222
+  star: 27677
+  watcher: 336
+  fork: 5221
   release: 398
   contributor: 1128
-  pullRequest: 9112
-  issue: 11116
+  pullRequest: 9115
+  issue: 11117
 language:
-  JavaScript: 11551507
-  TypeScript: 68086
+  JavaScript: 11561285
+  TypeScript: 68084
   EJS: 4962
   HTML: 823
   Shell: 475
-totalBytes: 11625853
+totalBytes: 11635629
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 2
     mergedPR: 48
-    openPR: 24
-    closedIssue: 19
-    openIssue: 24
-    commit: 60
+    openPR: 22
+    closedIssue: 20
+    openIssue: 23
+    commit: 65
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 4
-    mergedPR: 82
-    openPR: 29
-    closedIssue: 39
+    mergedPR: 83
+    openPR: 27
+    closedIssue: 37
     openIssue: 36
-    commit: 98
+    commit: 103
   last90d:
-    since: 2026-09-03
-    release: 7
-    mergedPR: 120
-    openPR: 32
-    closedIssue: 60
+    since: 2026-09-05
+    release: 6
+    mergedPR: 121
+    openPR: 30
+    closedIssue: 59
     openIssue: 39
-    commit: 147
+    commit: 152
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 15
-    mergedPR: 291
-    openPR: 34
-    closedIssue: 136
-    openIssue: 49
-    commit: 337
+    mergedPR: 290
+    openPR: 32
+    closedIssue: 135
+    openIssue: 48
+    commit: 342
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 32
-    mergedPR: 526
-    openPR: 40
-    closedIssue: 242
+    mergedPR: 527
+    openPR: 38
+    closedIssue: 241
     openIssue: 71
-    commit: 600
+    commit: 605
   last720d:
-    since: 2024-12-12
-    release: 61
-    mergedPR: 1040
-    openPR: 49
-    closedIssue: 637
+    since: 2024-12-14
+    release: 60
+    mergedPR: 1041
+    openPR: 47
+    closedIssue: 635
     openIssue: 90
-    commit: 1278
+    commit: 1277
 total:
   release: 398
-  mergedPR: 7344
-  openPR: 49
-  closedIssue: 11002
+  mergedPR: 7347
+  openPR: 47
+  closedIssue: 11003
   openIssue: 114
-  commit: 11155
+  commit: 11158
 ---
 path: /home/runner/.x-repo/github.com/eslint/eslint
-collectedAt: 2026-12-02T23:25:22Z
+collectedAt: 2026-12-04T03:18:39Z
 loc:
   JavaScript:
-    code: 466831
-    comments: 44290
-    blanks: 29266
+    code: 467030
+    comments: 44321
+    blanks: 29294
     files: 1493
   Json:
     code: 11034
@@ -155,9 +155,9 @@ loc:
     blanks: 0
     files: 1
 total:
-  code: 488941
-  comments: 106134
-  blanks: 53675
+  code: 489140
+  comments: 106165
+  blanks: 53703
   files: 2175
 ---
 date: "2026-11-30"
