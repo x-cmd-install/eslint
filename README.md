@@ -14,15 +14,15 @@ x install eslint
 
 ## Code insight
 
-Total: **488,643** lines of code across **1678** files in the top 5 languages.
+Total: **489,367** lines of code across **1682** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 469,886 | 44,549 | 29,614 | 1498 |
-| Json | 11,046 | 0 | 13 | 86 |
-| Sass | 3,202 | 54 | 597 | 35 |
+| JavaScript | 470,394 | 44,609 | 29,642 | 1499 |
+| Json | 11,053 | 0 | 13 | 87 |
+| Sass | 3,355 | 63 | 625 | 36 |
 | TypeScript | 3,081 | 3,725 | 579 | 21 |
-| Html | 1,237 | 16 | 89 | 38 |
+| Html | 1,278 | 16 | 92 | 39 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v10.16.0` (2026-11-27)
-- **Last commit**: 2026-12-11
+- **Latest**: `v10.17.0` (2026-12-11)
+- **Last commit**: 2026-12-12
 
 ## Popularity
 
-- **Stars**: 27,718 · **Forks**: 5,231 · **Open issues**: 11,130 · **Contributors**: 1,132
+- **Stars**: 27,715 · **Forks**: 5,217 · **Open issues**: 11,134 · **Contributors**: 1,132
 
 ## Totals (cumulative)
 
-- **Releases**: 398 · **Merged PRs**: 7370 · **Open PRs**: 39 · **Closed issues**: 11024 · **Open issues**: 106 · **Commits**: 11180
+- **Releases**: 399 · **Merged PRs**: 7375 · **Open PRs**: 44 · **Closed issues**: 11026 · **Open issues**: 108 · **Commits**: 11187
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 2 | 48 | 15 | 20 | 17 | 69 |
-| last60d | 2026-10-12 | 4 | 100 | 20 | 53 | 29 | 123 |
-| 90d | 2026-09-12 | 6 | 136 | 22 | 75 | 33 | 165 |
-| last180d | 2026-06-14 | 14 | 301 | 23 | 146 | 40 | 360 |
-| 360d | 2025-12-16 | 30 | 543 | 30 | 259 | 65 | 622 |
-| last720d | 2024-12-21 | 60 | 1058 | 39 | 643 | 83 | 1294 |
+| 30d | 2026-11-12 | 3 | 50 | 20 | 20 | 19 | 75 |
+| last60d | 2026-10-13 | 5 | 105 | 25 | 53 | 31 | 129 |
+| 90d | 2026-09-13 | 7 | 139 | 27 | 74 | 35 | 171 |
+| last180d | 2026-06-15 | 15 | 304 | 28 | 147 | 42 | 366 |
+| 360d | 2025-12-17 | 31 | 546 | 35 | 261 | 67 | 628 |
+| last720d | 2024-12-22 | 61 | 1063 | 44 | 644 | 85 | 1298 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for eslint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T17:01:28Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:34:35Z._
