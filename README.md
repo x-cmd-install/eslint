@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 27,715 · **Forks**: 5,217 · **Open issues**: 11,134 · **Contributors**: 1,132
+- **Stars**: 27,716 · **Forks**: 5,216 · **Open issues**: 11,139 · **Contributors**: 1,132
 
 ## Totals (cumulative)
 
-- **Releases**: 399 · **Merged PRs**: 7375 · **Open PRs**: 44 · **Closed issues**: 11026 · **Open issues**: 108 · **Commits**: 11187
+- **Releases**: 399 · **Merged PRs**: 7375 · **Open PRs**: 44 · **Closed issues**: 11026 · **Open issues**: 113 · **Commits**: 11187
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 3 | 50 | 20 | 20 | 19 | 75 |
-| last60d | 2026-10-13 | 5 | 105 | 25 | 53 | 31 | 129 |
-| 90d | 2026-09-13 | 7 | 139 | 27 | 74 | 35 | 171 |
-| last180d | 2026-06-15 | 15 | 304 | 28 | 147 | 42 | 366 |
-| 360d | 2025-12-17 | 31 | 546 | 35 | 261 | 67 | 628 |
-| last720d | 2024-12-22 | 61 | 1063 | 44 | 644 | 85 | 1298 |
+| 30d | 2026-11-13 | 3 | 45 | 19 | 16 | 24 | 64 |
+| last60d | 2026-10-14 | 5 | 103 | 25 | 52 | 36 | 121 |
+| 90d | 2026-09-14 | 7 | 138 | 27 | 74 | 40 | 163 |
+| last180d | 2026-06-16 | 15 | 303 | 28 | 147 | 47 | 348 |
+| 360d | 2025-12-18 | 31 | 545 | 35 | 261 | 72 | 622 |
+| last720d | 2024-12-23 | 61 | 1063 | 44 | 644 | 90 | 1298 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for eslint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:34:35Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:59:13Z._
