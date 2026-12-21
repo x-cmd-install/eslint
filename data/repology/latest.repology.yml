@@ -63,8 +63,8 @@
   srcname: eslint
   binname: eslint
   visiblename: eslint
-  version: 10.16.0
-  origversion: 10.16.0-1
+  version: 10.17.0
+  origversion: 10.17.0-1
   status: newest
   summary: An AST-based pattern checker for JavaScript
   licenses:
@@ -198,7 +198,7 @@
 - repo: homebrew
   srcname: eslint
   visiblename: eslint
-  version: 10.16.0
+  version: 10.17.0
   origversion: null
   status: newest
   summary: AST-based pattern checker for JavaScript
@@ -223,11 +223,25 @@
     - dr@jones.dk
   categories:
     - misc
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: eslint
+  binnames:
+    - eslint
+  visiblename: eslint
+  version: 5.16.0+~4.16.8
+  origversion: 5.16.0~dfsg+~4.16.8-5
+  status: outdated
+  maintainers:
+    - pkg-javascript-devel@lists.alioth.debian.org
+    - dr@jones.dk
+  categories:
+    - javascript
 - repo: macports
   srcname: devel/eslint
   binname: eslint
   visiblename: eslint
-  version: 10.16.0
+  version: 10.17.0
   origversion: null
   status: newest
   summary: Statically analyzes JavaScript and TypeScript to find problems
@@ -242,9 +256,9 @@
   srcname: eslint
   binname: eslint
   visiblename: eslint
-  version: 10.15.0
-  origversion: 10.15.0-1
-  status: outdated
+  version: 10.17.0
+  origversion: 10.17.0-1
+  status: newest
   summary: An AST-based pattern checker for JavaScript
   licenses:
     - MIT
@@ -253,8 +267,8 @@
   srcname: eslint
   binname: eslint
   visiblename: eslint
-  version: 10.16.0
-  origversion: 10.16.0-1
+  version: 10.17.0
+  origversion: 10.17.0-1
   status: newest
   summary: An AST-based pattern checker for JavaScript
   licenses:
@@ -264,8 +278,8 @@
   srcname: eslint
   binname: eslint
   visiblename: eslint
-  version: 10.16.0
-  origversion: 10.16.0-1
+  version: 10.17.0
+  origversion: 10.17.0-1
   status: newest
   summary: An AST-based pattern checker for JavaScript
   licenses:
@@ -274,8 +288,8 @@
   srcname: mingw-w64-eslint
   binname: mingw-w64-clang-x86_64-eslint
   visiblename: mingw-w64-clang-x86_64-eslint
-  version: 10.16.0
-  origversion: 10.16.0-1
+  version: 10.17.0
+  origversion: 10.17.0-1
   status: newest
   summary: An AST-based pattern checker for JavaScript (mingw-w64)
   licenses:
@@ -284,8 +298,8 @@
   srcname: mingw-w64-eslint
   binname: mingw-w64-clang-aarch64-eslint
   visiblename: mingw-w64-clang-aarch64-eslint
-  version: 10.16.0
-  origversion: 10.16.0-1
+  version: 10.17.0
+  origversion: 10.17.0-1
   status: newest
   summary: An AST-based pattern checker for JavaScript (mingw-w64)
   licenses:
@@ -294,8 +308,8 @@
   srcname: mingw-w64-eslint
   binname: mingw-w64-ucrt-x86_64-eslint
   visiblename: mingw-w64-ucrt-x86_64-eslint
-  version: 10.16.0
-  origversion: 10.16.0-1
+  version: 10.17.0
+  origversion: 10.17.0-1
   status: newest
   summary: An AST-based pattern checker for JavaScript (mingw-w64)
   licenses:
@@ -350,9 +364,9 @@
 - repo: nix_stable_26_11
   srcname: eslint
   visiblename: eslint
-  version: 10.15.0
+  version: 10.17.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Find and fix problems in your JavaScript code
   maintainers:
     - nix@mdaniels.me
@@ -362,7 +376,7 @@
 - repo: nix_unstable
   srcname: eslint
   visiblename: eslint
-  version: 10.16.0
+  version: 10.17.0
   origversion: null
   status: newest
   summary: Find and fix problems in your JavaScript code
@@ -413,20 +427,6 @@
     - dr@jones.dk
   categories:
     - misc
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: eslint
-  binnames:
-    - eslint
-  visiblename: eslint
-  version: 5.16.0+~4.16.8
-  origversion: 5.16.0~dfsg+~4.16.8-5
-  status: outdated
-  maintainers:
-    - pkg-javascript-devel@lists.alioth.debian.org
-    - dr@jones.dk
-  categories:
-    - javascript
 - repo: pureos_landing
   subrepo: landing/main
   srcname: eslint
