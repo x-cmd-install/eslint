@@ -47,37 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 27,716 · **Forks**: 5,219 · **Open issues**: 11,150 · **Contributors**: 1,133
+- **Stars**: 27,740 · **Forks**: 5,233 · **Open issues**: 11,150 · **Contributors**: 1,134
 
 ## Totals (cumulative)
 
-- **Releases**: 399 · **Merged PRs**: 7401 · **Open PRs**: 37 · **Closed issues**: 11040 · **Open issues**: 110 · **Commits**: 11213
+- **Releases**: 399 · **Merged PRs**: 7404 · **Open PRs**: 36 · **Closed issues**: 11040 · **Open issues**: 110 · **Commits**: 11216
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 58 | 14 | 22 | 23 | 80 |
-| last60d | 2026-10-22 | 4 | 116 | 19 | 60 | 32 | 141 |
-| 90d | 2026-09-22 | 6 | 154 | 20 | 82 | 36 | 182 |
-| last180d | 2026-06-24 | 15 | 315 | 21 | 156 | 44 | 370 |
-| 360d | 2025-12-26 | 31 | 565 | 28 | 274 | 69 | 645 |
-| last720d | 2024-12-31 | 61 | 1073 | 37 | 644 | 87 | 1314 |
-
-## Distribution status
-
-Reported by **47** distros on [repology.org](https://repology.org/project/eslint). **11** are ✅ on the latest upstream release, **35** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `6.4.0+~6.1.9` | ⚠️ outdated |
-| Debian 14 | `6.4.0+~6.1.9` | ⚠️ outdated |
-| Debian 13 | `6.4.0+~6.1.9` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `6.4.0+~6.1.9` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `6.4.0+~6.1.9` | ⚠️ outdated |
-| Arch | `10.17.0` | ✅ latest |
-| Homebrew | `10.17.0` | ✅ latest |
-| Nix unstable | `10.17.0` | ✅ latest |
+| 30d | 2026-11-22 | 2 | 61 | 13 | 21 | 23 | 83 |
+| last60d | 2026-10-23 | 4 | 118 | 18 | 58 | 32 | 144 |
+| 90d | 2026-09-23 | 6 | 155 | 19 | 82 | 36 | 185 |
+| last180d | 2026-06-25 | 15 | 317 | 20 | 156 | 44 | 373 |
+| 360d | 2025-12-27 | 31 | 566 | 27 | 274 | 69 | 648 |
+| last720d | 2025-01-01 | 61 | 1075 | 36 | 644 | 87 | 1313 |
 
 ## Improve this data
 
@@ -88,4 +73,4 @@ Install metadata for eslint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:23:51Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:37:28Z._
