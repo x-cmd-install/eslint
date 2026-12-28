@@ -14,11 +14,11 @@ x install eslint
 
 ## Code insight
 
-Total: **493,422** lines of code across **1683** files in the top 5 languages.
+Total: **493,452** lines of code across **1683** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 474,406 | 44,944 | 29,875 | 1500 |
+| JavaScript | 474,436 | 44,944 | 29,881 | 1500 |
 | Json | 11,059 | 0 | 13 | 87 |
 | Sass | 3,355 | 63 | 625 | 36 |
 | TypeScript | 3,083 | 3,725 | 581 | 21 |
@@ -43,26 +43,41 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v10.17.0` (2026-12-11)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-27
 
 ## Popularity
 
-- **Stars**: 27,826 · **Forks**: 5,250 · **Open issues**: 11,156 · **Contributors**: 1,137
+- **Stars**: 27,834 · **Forks**: 5,250 · **Open issues**: 11,157 · **Contributors**: 1,138
 
 ## Totals (cumulative)
 
-- **Releases**: 399 · **Merged PRs**: 7414 · **Open PRs**: 39 · **Closed issues**: 11045 · **Open issues**: 111 · **Commits**: 11227
+- **Releases**: 399 · **Merged PRs**: 7416 · **Open PRs**: 43 · **Closed issues**: 11045 · **Open issues**: 112 · **Commits**: 11229
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 60 | 16 | 20 | 24 | 79 |
-| last60d | 2026-10-28 | 4 | 123 | 19 | 60 | 33 | 145 |
-| 90d | 2026-09-28 | 6 | 155 | 22 | 81 | 38 | 183 |
-| last180d | 2026-06-30 | 14 | 321 | 23 | 156 | 46 | 361 |
-| 360d | 2026-01-01 | 31 | 571 | 30 | 278 | 70 | 656 |
-| last720d | 2025-01-06 | 61 | 1071 | 39 | 644 | 88 | 1313 |
+| 30d | 2026-11-28 | 1 | 58 | 20 | 21 | 24 | 81 |
+| last60d | 2026-10-29 | 4 | 124 | 23 | 60 | 33 | 147 |
+| 90d | 2026-09-29 | 6 | 156 | 26 | 81 | 39 | 185 |
+| last180d | 2026-07-01 | 14 | 322 | 27 | 156 | 47 | 363 |
+| 360d | 2026-01-02 | 31 | 573 | 34 | 278 | 71 | 658 |
+| last720d | 2025-01-07 | 61 | 1072 | 43 | 643 | 89 | 1309 |
+
+## Distribution status
+
+Reported by **47** distros on [repology.org](https://repology.org/project/eslint). **11** are ✅ on the latest upstream release, **35** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `6.4.0+~6.1.9` | ⚠️ outdated |
+| Debian 14 | `6.4.0+~6.1.9` | ⚠️ outdated |
+| Debian 13 | `6.4.0+~6.1.9` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `6.4.0+~6.1.9` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `6.4.0+~6.1.9` | ⚠️ outdated |
+| Arch | `10.17.0` | ✅ latest |
+| Homebrew | `10.17.0` | ✅ latest |
+| Nix unstable | `10.17.0` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +88,4 @@ Install metadata for eslint lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:36:44Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:47:54Z._
